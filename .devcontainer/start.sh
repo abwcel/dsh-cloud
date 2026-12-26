@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# 启动 DSH Web，并把访问地址与诊断信息自报到仓库，供本地 gh api 读取
+# 启动 DSH Web（经 cloudflared 隧道对外），并把访问地址与诊断信息自报到仓库
 set -u
 DOMAIN="${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN:-app.github.dev}"
-HOST="${CODESPACE_NAME:-localhost}-3080.${DOMAIN}"
+GH_HOST="${CODESPACE_NAME:-localhost}-3080.${DOMAIN}"
 LOG=/tmp/dsh.log
+CF_LOG=/tmp/cloudflared.log
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 REPO="${GITHUB_REPOSITORY:-abwcel/dsh-cloud}"
 
@@ -22,7 +23,27 @@ upload() { # upload <local-file> <repo-path>
   curl -s -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d "$body" "$api" > /dev/null
 }
 
-# 1) 应用 bootstrap（只做一次）：插件 + 模型配置 + 账号凭据
+# 0) cloudflared 隧道
+if ! command -v cloudflared >/dev/null 2>&1; then
+  curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 2>/dev/null \
+    || curl -fsSL -o "$HOME/cloudflared" https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 2>/dev/null
+  CF_BIN=$(command -v cloudflared || echo "$HOME/cloudflared")
+  chmod +x "$CF_BIN" 2>/dev/null
+fi
+CF_BIN=$(command -v cloudflared || echo "$HOME/cloudflared")
+if ! pgrep -f "cloudflared tunnel" >/dev/null 2>&1; then
+  : > "$CF_LOG"
+  nohup "$CF_BIN" tunnel --url http://127.0.0.1:3080 --no-autoupdate > "$CF_LOG" 2>&1 &
+fi
+CF_URL=""
+for i in $(seq 1 40); do
+  CF_URL=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' "$CF_LOG" | head -1)
+  [ -n "$CF_URL" ] && break
+  sleep 2
+done
+CF_HOST="${CF_URL#https://}"
+
+# 1) 应用 bootstrap（只做一次）
 if [ -d "$REPO_DIR/bootstrap" ] && [ ! -f "$HOME/.dsh/.bootstrap-done" ]; then
   mkdir -p "$HOME/.dsh"
   cp -r "$REPO_DIR/bootstrap/workbuddy-vault" "$HOME/.dsh/" 2>/dev/null || true
@@ -34,11 +55,13 @@ if [ -d "$REPO_DIR/bootstrap" ] && [ ! -f "$HOME/.dsh/.bootstrap-done" ]; then
   touch "$HOME/.dsh/.bootstrap-done"
 fi
 
-# 2) 启动 dsh web
+# 2) 启动 dsh web（信任 github.dev 与 cloudflared 两个 host）
 if ! pgrep -f "dsh web" >/dev/null 2>&1; then
   : > "$LOG"
+  extra=()
+  [ -n "$CF_HOST" ] && extra+=(--trusted-host "$CF_HOST" --public-url "$CF_URL")
   nohup dsh web --host 127.0.0.1 --port 3080 --no-open \
-    --trusted-host "$HOST" --public-url "https://$HOST" \
+    --trusted-host "$GH_HOST" --public-url "https://$GH_HOST" "${extra[@]}" \
     > "$LOG" 2>&1 &
 fi
 
@@ -48,23 +71,23 @@ for i in $(seq 1 60); do
   [ -n "$url" ] && break
   sleep 2
 done
-if [ -n "$url" ]; then
-  echo "$url" > /tmp/dsh-url.txt
-  tok="${url##*token=}"
-  pub="https://${HOST}/?token=${tok}"
+tok="${url##*token=}"
+if [ -n "$CF_URL" ] && [ -n "$tok" ]; then
+  pub="${CF_URL}/?token=${tok}"
   printf '%s' "$pub" > /tmp/dsh-url.txt
   upload /tmp/dsh-url.txt state/dsh-url.txt
 fi
 
-# 3) 诊断信息
+# 3) 诊断
 sleep 5
 {
   echo "== date $(date -u)"
-  echo "== ps"; ps -ef | grep -E 'dsh' | grep -v grep | head -20
-  echo "== dsh.log"; tail -c 4000 "$LOG" 2>&1
-  echo "== bootstrap.log"; tail -c 3000 /tmp/bootstrap.log 2>&1
-  echo "== profile"; ls "$HOME/.dsh/profiles/web" 2>&1 | head -20
-  echo "== patch workbuddy count"; grep -c "dsh-connect-workbuddy" "$HOME/.dsh/profiles/web/cordis.patch.yml" 2>&1
+  echo "== cf url ${CF_URL:-none}"
+  echo "== ps"; ps -ef | grep -E 'dsh web|cloudflared' | grep -v grep | head -10
+  echo "== dsh.log"; tail -c 3000 "$LOG" 2>&1
+  echo "== cloudflared.log"; tail -c 1500 "$CF_LOG" 2>&1
+  echo "== bootstrap.log"; tail -c 2000 /tmp/bootstrap.log 2>&1
+  echo "== local curl"; curl -s -o /dev/null -w "local=%{http_code}\n" "http://127.0.0.1:3080/?token=${tok}"; curl -s -o /dev/null -w "cf=%{http_code}\n" "${CF_URL}/?token=${tok}"
   echo "== listen"; (ss -ltn 2>/dev/null || netstat -ltn 2>/dev/null) | grep 3080
 } > /tmp/diag.txt
 upload /tmp/diag.txt state/diag.txt
