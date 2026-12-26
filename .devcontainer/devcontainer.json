@@ -8,7 +8,7 @@
   "postStartCommand": "bash .devcontainer/start.sh",
   "forwardPorts": [3080],
   "portsAttributes": {
-    "3080": { "label": "DSH Web", "visibility": "private", "onAutoForward": "notify" }
+    "3080": { "label": "DSH Web", "visibility": "public", "onAutoForward": "notify" }
   },
   "hostRequirements": { "cpus": 2 }
 }
