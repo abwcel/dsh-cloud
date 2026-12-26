@@ -4,7 +4,22 @@ set -u
 DOMAIN="${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN:-app.github.dev}"
 HOST="${CODESPACE_NAME:-localhost}-3080.${DOMAIN}"
 LOG=/tmp/dsh.log
+REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 
+# 1) 应用 bootstrap（只做一次）：插件 + 模型配置 + 账号凭据
+if [ -d "$REPO_DIR/bootstrap" ] && [ ! -f "$HOME/.dsh/.bootstrap-done" ]; then
+  mkdir -p "$HOME/.dsh"
+  cp -r "$REPO_DIR/bootstrap/workbuddy-vault" "$HOME/.dsh/" 2>/dev/null || true
+  cp "$REPO_DIR"/bootstrap/.workbuddy-*.json "$HOME/.dsh/" 2>/dev/null || true
+  if ! command -v pnpm >/dev/null 2>&1; then
+    corepack enable pnpm >/dev/null 2>&1 || npm i -g pnpm >/dev/null 2>&1 || true
+  fi
+  dsh plugin --profile web add dsh-connect-workbuddy@5.43.1 >> /tmp/bootstrap.log 2>&1 || true
+  node "$REPO_DIR/bootstrap/apply.mjs" >> /tmp/bootstrap.log 2>&1 || true
+  touch "$HOME/.dsh/.bootstrap-done"
+fi
+
+# 2) 启动 dsh web
 if ! pgrep -f "dsh web" >/dev/null 2>&1; then
   : > "$LOG"
   nohup dsh web --host 127.0.0.1 --port 3080 --no-open \

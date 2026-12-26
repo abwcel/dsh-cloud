@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "probes": {
+    "29f1454562caaee1fb55a46a": {
+      "outcome": "rate-limited",
+      "atMs": 1798079525225,
+      "source": "live-request",
+      "modelId": "hy4flash-free",
+      "retryAtMs": 1798161020000,
+      "message": "{\"code\":6004,\"msg\":\"您的使用量已超出频率限制，将在 2026-12-25 09:10:20 UTC+8 重置，您也可以切换其他模型继续使用。\",\"requestId\":\"c0962cd7-f9b8-436f-b448-fe44c2b6931d\",\"resetAt\":1798161020,\"extra\":{\"resetAt\":1798161020}}",
+      "accountName": "苏金易丶"
+    },
+    "88707b3755fe553818799aaf": {
+      "outcome": "ok",
+      "atMs": 1798073702334,
+      "source": "test-batch",
+      "message": "credit 0",
+      "accountName": "苏金易丶",
+      "modelId": "hy4flash-free"
+    }
+  },
+  "credits": {
+    "29f1454562caaee1fb55a46a": {
+      "atMs": 1798252017764,
+      "credits": {
+        "total": 3230.3400032,
+        "packages": [
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798764159000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 10,
+            "size": 10,
+            "monthly": false,
+            "expiresAtMs": 1798817421000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 10,
+            "size": 10,
+            "monthly": false,
+            "expiresAtMs": 1798827497000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798847429000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798906512000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798992467000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799108088000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799242084000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799282307000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799369018000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799455097000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799513370000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799628225000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799706575000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799770129000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799856578000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799944079000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800029056000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800115861000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800227396000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800288255000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800376058000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800461109000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800547319000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800664822000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800720835000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800837478000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800893541000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 178,
+            "size": 178,
+            "monthly": false,
+            "expiresAtMs": 1826121959000
+          },
+          {
+            "packageName": "Buddy AI个人体验版",
+            "remain": 432.3400032,
+            "size": 500,
+            "monthly": true,
+            "refreshAtMs": 1798732800000
+          }
+        ],
+        "expiringSoon": 0,
+        "nearestExpiryMs": 1798764159000
+      }
+    },
+    "88707b3755fe553818799aaf": {
+      "atMs": 1798252017764,
+      "credits": {
+        "total": 3022.21000197,
+        "packages": [
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798764161000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 10,
+            "size": 10,
+            "monthly": false,
+            "expiresAtMs": 1798829300000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 10,
+            "size": 10,
+            "monthly": false,
+            "expiresAtMs": 1798836509000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798847432000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798906514000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1798992469000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799108091000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799242097000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799283285000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799369021000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799455099000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799510970000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799628228000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799706605000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799770131000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799856580000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1799944081000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800029059000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800115863000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800227399000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800288256000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800376060000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800461112000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800547322000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800635043000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800720837000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800837480000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 100,
+            "size": 100,
+            "monthly": false,
+            "expiresAtMs": 1800894499000
+          },
+          {
+            "packageName": "Buddy AI个人国内运营裂变包",
+            "remain": 161,
+            "size": 161,
+            "monthly": false,
+            "expiresAtMs": 1826122986000
+          },
+          {
+            "packageName": "Buddy AI个人体验版",
+            "remain": 241.21000197,
+            "size": 500,
+            "monthly": true,
+            "refreshAtMs": 1798732800000
+          }
+        ],
+        "expiringSoon": 0,
+        "nearestExpiryMs": 1798764161000
+      }
+    }
+  },
+  "rotation": {
+    "accountId": "29f1454562caaee1fb55a46a",
+    "atMs": 1798252016758
+  }
+}

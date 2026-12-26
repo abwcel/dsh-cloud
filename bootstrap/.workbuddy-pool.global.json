@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "probes": {
+    "e76a8057e1c6b281fa8446b1": {
+      "outcome": "rate-limited",
+      "atMs": 1798185216263,
+      "source": "live-request",
+      "retryAtMs": 1798245660000,
+      "message": "{\"code\":6004,\"msg\":\"usage exceeds frequency limit, but don't worry, your usage will reset at 2026-12-26 08:41:00 UTC+8, alternatively, you can switch to the other models to continue using it.\",\"requestId\":\"d1dbb78e-5e1d-4a11-9cba-bbcfec69e50a\",\"resetAt\":1798245660,\"extra\":{\"resetAt\":1798245660}}",
+      "accountName": "abwcel",
+      "modelId": "deepseek-v4.1-flash"
+    },
+    "f496fb78a9184f1eb4490562": {
+      "outcome": "ok",
+      "atMs": 1796835129802,
+      "source": "test-batch",
+      "message": "credit 0",
+      "accountName": "qian15905771021@gmail.com",
+      "modelId": "hy4flash-free"
+    },
+    "a798b6a7bcec88c8b8cdffd7": {
+      "outcome": "rate-limited",
+      "atMs": 1798198028262,
+      "source": "live-request",
+      "modelId": "hy4.1-flash",
+      "retryAtMs": 1798210784000,
+      "message": "{\"code\":6004,\"msg\":\"usage exceeds frequency limit, but don't worry, your usage will reset at 2026-12-25 22:59:44 UTC+8, alternatively, you can switch to the other models to continue using it.\",\"requestId\":\"bb2e02da-f6ab-458b-a761-9c775a63baac\",\"displayType\":\"LIMIT_AUTHORIZE\",\"resetAt\":1798210784,\"ex",
+      "accountName": "qian15905771021@gmail.com"
+    }
+  },
+  "credits": {
+    "a798b6a7bcec88c8b8cdffd7": {
+      "atMs": 1798252027946,
+      "credits": {
+        "total": 279.9500002,
+        "packages": [
+          {
+            "packageName": "Free Plan Subscription",
+            "remain": 100,
+            "size": 100,
+            "monthly": true,
+            "refreshAtMs": 1798732800000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799602185000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799697298000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799778894000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799858863000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799944226000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 29.9500002,
+            "size": 50,
+            "monthly": false,
+            "expiresAtMs": 1798589995000
+          }
+        ],
+        "expiringSoon": 0,
+        "nearestExpiryMs": 1798589995000
+      }
+    },
+    "e76a8057e1c6b281fa8446b1": {
+      "atMs": 1798252027946,
+      "credits": {
+        "total": 351.3700002,
+        "packages": [
+          {
+            "packageName": "Free Plan Subscription",
+            "remain": 0,
+            "size": 100,
+            "monthly": true,
+            "refreshAtMs": 1798732800000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 21.3700002,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1798740939000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1798828519000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1798916287000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799189584000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799351003000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799435763000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799523361000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799599462000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799697306000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799778896000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799858369000
+          },
+          {
+            "packageName": "Bonus Pack",
+            "remain": 30,
+            "size": 30,
+            "monthly": false,
+            "expiresAtMs": 1799946972000
+          }
+        ],
+        "expiringSoon": 0,
+        "nearestExpiryMs": 1798740939000
+      }
+    }
+  },
+  "rotation": {
+    "accountId": "a798b6a7bcec88c8b8cdffd7",
+    "atMs": 1798252670265
+  }
+}
