@@ -1,12 +1,12 @@
-== date Sat Dec 26 03:04:11 UTC 2026
+== date Sat Dec 26 03:22:23 UTC 2026
 == ps
-vscode       911     843 55 03:03 pts/0    00:00:06 node /usr/local/share/nvm/versions/node/v24.24.0/bin/dsh web --host 127.0.0.1 --port 3080 --no-open --trusted-host improved-lamp-5vr6gq74xxq6cv6xg-3080.app.github.dev --public-url https://improved-lamp-5vr6gq74xxq6cv6xg-3080.app.github.dev
+vscode       963     898 53 03:22 pts/0    00:00:06 node /usr/local/share/nvm/versions/node/v24.24.0/bin/dsh web --host 127.0.0.1 --port 3080 --no-open --trusted-host obscure-enigma-wv56r7q9g77gcgr5j-3080.app.github.dev --public-url https://obscure-enigma-wv56r7q9g77gcgr5j-3080.app.github.dev
 == dsh.log
-dsh web: https://improved-lamp-5vr6gq74xxq6cv6xg-3080.app.github.dev/?token=Ey1rCR-Jp3w_lyDgddYrKxXO2fRzOU660BNpgdVQ4xs
+dsh web: https://obscure-enigma-wv56r7q9g77gcgr5j-3080.app.github.dev/?token=sCstXyM36zQq6PoLYDM255R5_QQ7Sxdg7rL9RSJJWiI
 == bootstrap.log
 --- pnpm: /usr/local/share/nvm/versions/node/v24.24.0/bin/pnpm
 dsh: initialized profile web at /home/vscode/.dsh/profiles/web
-Progress: resolved 0, reused 0, downloaded 1, added 0
+Progress: resolved 1, reused 0, downloaded 0, added 0
 Packages are hard linked from the content-addressable store to the virtual store.
   Content-addressable store is at: /home/vscode/.local/share/pnpm/store/v11
   Virtual store is at:             node_modules/.pnpm
@@ -19,7 +19,7 @@ dependencies:
 
 ✗ 9 peer dependencies have issues: @deepseek-ai/cordis, @deepseek-ai/dsh-atomic-write, @deepseek-ai/dsh-attachment and 6 more (see "pnpm peers check")
 
-Done in 1.8s using pnpm v12.30.1
+Done in 1s using pnpm v12.30.1
 --- plugin exit=0
 patch merged
 --- apply exit=0
