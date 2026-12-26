@@ -123,6 +123,6 @@ start_dsh
 upload_url
 upload_diag
 
-# 看护进程：新会话（setsid），与 postStart 的进程组解耦
-setsid nohup bash "$REPO_DIR/.devcontainer/start.sh" --watch >> /tmp/watchdog.log 2>&1 &
-echo "watchdog started pid=$!"
+# 关键：postStart 必须在前台常驻。一旦 postStart 退出，VS Code 会回收它拉起的所有后台进程。
+echo "entering foreground watchdog"
+watch_loop
