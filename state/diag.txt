@@ -1,42 +1,30 @@
-== date Sat Dec 26 03:33:54 UTC 2026
-== cf url https://keywords-columns-evening-determines.trycloudflare.com
+== date Sat Dec 26 03:53:20 UTC 2026
+== cf url https://lemon-newport-tickets-baby.trycloudflare.com tok set
 == ps
-vscode       900     886  0 03:33 pts/0    00:00:00 /home/vscode/cloudflared tunnel --url http://127.0.0.1:3080 --no-autoupdate
-vscode       998     886 47 03:33 pts/0    00:00:06 node /usr/local/share/nvm/versions/node/v24.24.0/bin/dsh web --host 127.0.0.1 --port 3080 --no-open --trusted-host dsh-cloud-4qv4j7pgwgpp2jxvq-3080.app.github.dev --public-url https://dsh-cloud-4qv4j7pgwgpp2jxvq-3080.app.github.dev --trusted-host keywords-columns-evening-determines.trycloudflare.com --public-url https://keywords-columns-evening-determines.trycloudflare.com
+vscode      1003     918  0 03:53 pts/0    00:00:00 /home/vscode/cloudflared tunnel --protocol http2 --url http://127.0.0.1:3080 --no-autoupdate
+vscode      1059     918 86 03:53 pts/0    00:00:06 node /usr/local/share/nvm/versions/node/v24.24.0/bin/dsh web --host 127.0.0.1 --port 3080 --no-open --trusted-host dsh-cloud-5vr6gq74xqx73prvv-3080.app.github.dev --public-url https://dsh-cloud-5vr6gq74xqx73prvv-3080.app.github.dev --trusted-host lemon-newport-tickets-baby.trycloudflare.com --public-url https://lemon-newport-tickets-baby.trycloudflare.com
 == dsh.log
-dsh web: https://keywords-columns-evening-determines.trycloudflare.com/?token=yG9G5iykzFywb24ZnTMQYXdJu4jHig6KkHrFKvd_jAo
+dsh web: https://lemon-newport-tickets-baby.trycloudflare.com/?token=sWbjAH9MgNm9SQ26-a5-a7seRD9SblsNiR3ydc5acZQ
 == cloudflared.log
------------------------------------------------------------------+
-2026-12-26T03:33:42Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=region1.v2.argotunnel.com
-2026-12-26T03:33:42Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=region2.v2.argotunnel.com
-2026-12-26T03:33:42Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=region1.v2.argotunnel.com
-2026-12-26T03:33:42Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=region2.v2.argotunnel.com
-2026-12-26T03:33:42Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=region1.v2.argotunnel.com
-2026-12-26T03:33:42Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=region2.v2.argotunnel.com
-2026-12-26T03:33:42Z INF precheck component="Cloudflare API" details="API is reachable" run_id=614b9729-0e65-4e7b-9a25-2452f72838ca status=pass target=api.cloudflare.com:443
-2026-12-26T03:33:42Z INF precheck complete hard_fail=false run_id=614b9729-0e65-4e7b-9a25-2452f72838ca suggested_protocol=quic
-== bootstrap.log
---- pnpm: /usr/local/share/nvm/versions/node/v24.24.0/bin/pnpm
-dsh: initialized profile web at /home/vscode/.dsh/profiles/web
-Progress: resolved 1, reused 0, downloaded 0, added 0
-Packages are hard linked from the content-addressable store to the virtual store.
-  Content-addressable store is at: /home/vscode/.local/share/pnpm/store/v11
-  Virtual store is at:             node_modules/.pnpm
-Progress: resolved 1, reused 0, downloaded 1, added 1, done
-Packages: +1 (100% downloaded)
-↓
-
-dependencies:
-+ dsh-connect-workbuddy 5.43.1
-
-✗ 9 peer dependencies have issues: @deepseek-ai/cordis, @deepseek-ai/dsh-atomic-write, @deepseek-ai/dsh-attachment and 6 more (see "pnpm peers check")
-
-Done in 1.1s using pnpm v12.30.1
---- plugin exit=0
-patch merged
---- apply exit=0
+ASS    DNS Resolved successfully      |
+2026-12-26T03:53:17Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully      |
+2026-12-26T03:53:17Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful     |
+2026-12-26T03:53:17Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful     |
+2026-12-26T03:53:17Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful   |
+2026-12-26T03:53:17Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful   |
+2026-12-26T03:53:17Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable               |
+2026-12-26T03:53:17Z INF |                                                                                      |
+2026-12-26T03:53:17Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'http2' as primary protocol.  |
+2026-12-26T03:53:17Z INF +--------------------------------------------------------------------------------------+
+2026-12-26T03:53:17Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=region1.v2.argotunnel.com
+2026-12-26T03:53:17Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=region2.v2.argotunnel.com
+2026-12-26T03:53:17Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=region1.v2.argotunnel.com
+2026-12-26T03:53:17Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=region2.v2.argotunnel.com
+2026-12-26T03:53:17Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=region1.v2.argotunnel.com
+2026-12-26T03:53:17Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=region2.v2.argotunnel.com
+2026-12-26T03:53:17Z INF precheck component="Cloudflare API" details="API is reachable" run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 status=pass target=api.cloudflare.com:443
+2026-12-26T03:53:17Z INF precheck complete hard_fail=false run_id=8c6ff17a-5a0d-42eb-ad81-f402a38f3675 suggested_protocol=http2
 == local curl
 local=303
+== cf curl
 cf=303
-== listen
-LISTEN 0      511        127.0.0.1:3080       0.0.0.0:*          
