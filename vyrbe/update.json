@@ -1,0 +1,10 @@
+{
+  "app": "Vyrbe",
+  "package": "com.melo.music",
+  "version": "7.0",
+  "versionCode": 70,
+  "downloadUrl": "",
+  "backupDownloadUrl": "",
+  "forceUpdate": false,
+  "changelog": "当前版本为最新版。后续版本由 Muse 发布到本仓库，App 检查更新读取此文件。"
+}
