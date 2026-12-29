@@ -1,8 +1,8 @@
-== date Tue Dec 29 20:20:25 UTC 2026
+== date Tue Dec 29 20:21:28 UTC 2026
 == cf url https://programme-generous-transparency-toddler.trycloudflare.com tok set
 == ps
 vscode       100      90  0 17:42 pts/0    00:00:01 /home/vscode/cloudflared tunnel --protocol http2 --url http://127.0.0.1:3080 --no-autoupdate
-vscode       161      90  0 17:42 pts/0    00:01:20 node /usr/local/share/nvm/versions/node/v24.24.0/bin/dsh web --host 127.0.0.1 --port 3080 --no-open --trusted-host dsh-cloud-5vr6gq74xqpwh74g6-3080.app.github.dev --public-url https://dsh-cloud-5vr6gq74xqpwh74g6-3080.app.github.dev --trusted-host programme-generous-transparency-toddler.trycloudflare.com --public-url https://programme-generous-transparency-toddler.trycloudflare.com
+vscode       161      90  0 17:42 pts/0    00:01:21 node /usr/local/share/nvm/versions/node/v24.24.0/bin/dsh web --host 127.0.0.1 --port 3080 --no-open --trusted-host dsh-cloud-5vr6gq74xqpwh74g6-3080.app.github.dev --public-url https://dsh-cloud-5vr6gq74xqpwh74g6-3080.app.github.dev --trusted-host programme-generous-transparency-toddler.trycloudflare.com --public-url https://programme-generous-transparency-toddler.trycloudflare.com
 == dsh.log
 dsh web: https://programme-generous-transparency-toddler.trycloudflare.com/?token=0XwiEyO2SBTPo3uP0JYb_zsF3KAwAPxnTvfQudbzOig
 == cloudflared.log
